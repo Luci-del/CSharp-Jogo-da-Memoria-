@@ -1,0 +1,10 @@
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\bin\Debug\jogo da memoria.exe.config
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\bin\Debug\jogo da memoria.exe
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\bin\Debug\jogo da memoria.pdb
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo da memoria.csproj.AssemblyReference.cache
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo_da_memoria.Form1.resources
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo_da_memoria.Properties.Resources.resources
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo da memoria.csproj.GenerateResource.cache
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo da memoria.csproj.CoreCompileInputs.cache
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo da memoria.exe
+C:\Users\luciana.faatoledo\source\repos\jogo da memoria\jogo da memoria\obj\Debug\jogo da memoria.pdb
